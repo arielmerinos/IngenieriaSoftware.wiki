@@ -25,7 +25,7 @@ Describe las clases principales dentro de cada módulo usando UML.
 
 ## 📊 Modelo de Entidad-Relación
 
-![](https://github.com/JuanSosaCiencias/IngenieriaSoftware/blob/ee1b2ebf6cc45a698bfef88403e9d0e9c049224c/docs/diagrams/entidadRelacion.png)
+![](https://github.com/JuanSosaCiencias/IngenieriaSoftware/blob/preliminar/docs/diagrams/entidadRelacion.png)
 
 
 ## 🗺 Planos de Página (Wireframes)
