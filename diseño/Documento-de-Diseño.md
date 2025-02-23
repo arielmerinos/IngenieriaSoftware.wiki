@@ -12,9 +12,12 @@ Lista y descripción de los módulos clave del sistema, por ejemplo:
 
 | Módulo | Descripción |
 |--------|------------|
-| **Autenticación** | Maneja el inicio de sesión, registro y control de acceso. |
-| **Gestión de Usuarios** | Administración de perfiles y roles dentro del sistema. |
-| **Procesamiento de Datos** | Encargado de la lógica principal y procesamiento de información. |
+| **Autenticación** | Maneja el inicio de sesión, registro y permisos de los susuarios |
+| **Gestión de Perfiles y Usuarios** | Manejo de la infromación del usuario, intereses, certificaciones y portafolios de los usuarios. También gestiona las relaciones entre usuarios (seguimiento, notificaciones, etc) |
+| **Recomendaciones** | Implementación de la búsqueda y el sistema de recomendaciones |
+| **Interacciones** | Maneja los foros, los comentarios en convocatorias y la posibilidad de formar grupos o redes de colaboración |
+| **Notificaciones** | Maneja las alertas de nuevas convocatorioas, foros (comentarios, interacciones) y actualizaciones |
+| **Publicado y gestión de las convocatoriass** | Maneha la creación y edición  de las convocatorias |
 | **Interfaz de Usuario** | Manejo de la capa de presentación y navegación del sistema. |
 
 ---
