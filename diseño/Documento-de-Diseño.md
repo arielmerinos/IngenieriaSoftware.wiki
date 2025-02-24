@@ -398,6 +398,7 @@ Permite al usuario borrar algun comentario quye haya hecho.
  - idComentario
 
 ***Salida***
+
 ---
 * POST `seguir`
 
