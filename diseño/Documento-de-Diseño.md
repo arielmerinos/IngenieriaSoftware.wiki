@@ -316,7 +316,6 @@ Elimina un correo del usuario.
  - contrasena
  - correo
 
-***Salida***
 
 
 ---
@@ -330,6 +329,7 @@ Modifica la contrasena del usuario.
  - nuevaContrasena
 
 ***Salida***
+
 
 * POST `data`
 
@@ -428,6 +428,7 @@ Permite al usuario guardar una convocatoria.
  - idConvocatoria
 
 ***Salida***
+
 ---
 * DELETE `guardadas`
 
