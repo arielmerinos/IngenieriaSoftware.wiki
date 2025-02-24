@@ -13,29 +13,37 @@ Lista y descripción de los módulos clave del sistema, por ejemplo:
 | Módulo | Descripción |
 |--------|------------|
 | **Autenticación** | Maneja el inicio de sesión, registro y permisos de los usuarios |
-| **Gestión de Perfiles y Usuarios** | Manejo de la infromación del usuario, intereses, certificaciones y portafolios de los usuarios. También gestiona las relaciones entre usuarios (seguimiento, notificaciones, etc) |
-| **Recomendaciones** | Implementación de la búsqueda y el sistema de recomendaciones |
+| **Gestión de Perfil** | Manejo de la infromación del usuario, intereses, certificaciones y portafolios de los usuarios. |
+| **Gestión de Usuario** | Gestiona las relaciones entre usuarios (seguimiento, notificaciones, etc) |
+| **Administración y moderación** | Revisión de contenido y control de usuarios|
+| **Recomendaciones** | Recomendaciones en base al usuario |
 | **Comentarios** | Seccion de los comentarios en las convocatorias|
 | **Notificaciones** | Maneja las alertas de nuevas convocatorias, foros (comentarios, interacciones) y actualizaciones |
 | **Publicado y gestión de las convocatorias** | Maneja la creación y edición  de las convocatorias |
 | **Interfaz de Usuario** | Manejo de la capa de presentación y navegación del sistema. |
+| **Buscador** | Manejo de las queries que hace el usuario incluye historial|
 
-* **Autenticación**
+
+* Autenticación
 	* Inicio de sesion 
 	* Registro 
-*  Gestión de Perfiles y usuarios 
+*  Gestión de Perfiles
 	* Editar perfil 
 		* Agregar intereses 
 		* Agregar certificaciones 
 		* Agregar portafolio 
 		* Subir curriculum 
-		* Convocatorias guardadas 
-	* Seguir perfiles 
+		* Convocatorias guardadas  
+* Gestión de usuarios
+	* Seguir perfiles
+	* Notificar usuarios
+        * Dar likes
+* Administración y moderación
+	* Revisión de contenido
+	* Control de usuarios
 * Recomendaciones 
 	* Sugerir Convocatorias 
-		* Tomas las categorías que generalmente el usuario pone en el buscador y también toma en cuenta los intereses y el país del usuario 
 	* Actualizar Recomendaciones 
-		* Se actualiza conforme al historial y las categorías de las becas guardadas
 * Comentarios 
 	* Comentario
 		* Un usuario puede hacer una pregunta o comentar que busca equipo o ayuda para la convocatoria
@@ -165,7 +173,14 @@ Borrar cuenta.
  - correo
  - contrasena
 
+* PATCH `perfil`
 
+Actualizar detalles de cuenta, solo envias lo que necsesites cambiar.
+
+***Entrada***
+ - tokenSesion
+ - idUsuario
+ - datos (objeto Jason)
 
 ---
 ## Base de datos 
@@ -283,8 +298,6 @@ Obtiene una lista de las categorias disponibles.
 ***Salida***
 
  - categorias
-
-
 ---
 * GET `guardadas`
 
@@ -317,8 +330,6 @@ Elimina un correo del usuario.
  - contrasena
  - correo
 
-
-
 ---
 * POST `contrasena`
 
@@ -328,7 +339,6 @@ Modifica la contrasena del usuario.
  - tokenSesion
  - viejaContrasena
  - nuevaContrasena
-
 
 * POST `data`
 
