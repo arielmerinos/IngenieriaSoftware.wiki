@@ -40,7 +40,7 @@ en [Miro](https://miro.com/app/board/uXjVIbF8mzg=/?share_link_id=773260038740)
 
 **Elementos**: Campos de entrada (correo electrónico, contraseña), botones de acción (Iniciar Sesión, Registrarse).
 
-![.\wireframes\login.png]![Login Wireframe](.\wireframes\login.png)
+![Login Wireframe](https://github.com/JuanSosaCiencias/IngenieriaSoftware/blob/main/docs/wireframes/login.png)
 
 **Descripción**: Página para que los usuarios y organizaciones inicien sesión en la plataforma.
 
@@ -50,7 +50,7 @@ en [Miro](https://miro.com/app/board/uXjVIbF8mzg=/?share_link_id=773260038740)
 
 **Descripción**: Página para la creación de cuentas de usuario y organización.
 
-![Registro Wireframe](./wireframes/registro.png)
+![Registro Wireframe](https://github.com/JuanSosaCiencias/IngenieriaSoftware/blob/main/docs/wireframes/registro.png)
 
 3. **Catálogo**
 
@@ -58,7 +58,7 @@ en [Miro](https://miro.com/app/board/uXjVIbF8mzg=/?share_link_id=773260038740)
 
 **Descripción**: Visualización del catálogo de becas, cursos y concursos con opciones de filtrado y búsqueda.
 
-![Oportunidades Wireframe](./wireframes/oportunidades.png)
+![Oportunidades Wireframe](https://github.com/JuanSosaCiencias/IngenieriaSoftware/blob/main/docs/wireframes/oportunidades.png)
 
 4. **Detalles de la convocatoria** 
 
@@ -66,7 +66,7 @@ en [Miro](https://miro.com/app/board/uXjVIbF8mzg=/?share_link_id=773260038740)
 
 **Descripción**: Página con toda la información relevante de una convocatoria específica y opción para aplicar y sección de comentarios. 
 
-![Convocatoria Wireframe](./wireframes/convocatoria.png)
+![Convocatoria Wireframe](https://github.com/JuanSosaCiencias/IngenieriaSoftware/blob/main/docs/wireframes/convocatoria.png)
 
 
 6. **Perfil del usuario(currículum)**
@@ -81,7 +81,7 @@ en [Miro](https://miro.com/app/board/uXjVIbF8mzg=/?share_link_id=773260038740)
 
 **Descripción**: Página para buscar convocatorias, perfiles y organizaciones.
 
-![Oportunidades Wireframe](./wireframes/oportunidades.png)
+![Oportunidades Wireframe](https://github.com/JuanSosaCiencias/IngenieriaSoftware/blob/main/docs/wireframes/oportunidades.png)
 
 8. **Página de inicio** 
 
@@ -89,7 +89,7 @@ en [Miro](https://miro.com/app/board/uXjVIbF8mzg=/?share_link_id=773260038740)
 
 **Descripción**: Página de bienvenida con acceso rápido a las secciones más importantes.
 
-![Home Wireframe](./wireframes/home.png)
+![Home Wireframe](https://github.com/JuanSosaCiencias/IngenieriaSoftware/blob/main/docs/wireframes/home.png)
 
 
 
