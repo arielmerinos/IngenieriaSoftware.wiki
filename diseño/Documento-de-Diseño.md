@@ -56,7 +56,7 @@ Lista y descripción de los módulos clave del sistema, por ejemplo:
 ---
 
 ## 📌 Clases y Responsabilidades
-Describe las clases principales dentro de cada módulo usando UML. 
+![](https://github.com/JuanSosaCiencias/IngenieriaSoftware/blob/main/docs/diagrams/clases.png
 
 
 ## 📊 Modelo de Entidad-Relación
