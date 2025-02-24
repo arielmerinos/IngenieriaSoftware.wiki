@@ -154,6 +154,7 @@ Crear cuenta.
 
 ***Salida***
  - tokenSesion
+
 ---
 * DELETE `registro`
 
@@ -307,6 +308,8 @@ Añade un correo al usuario.
  - correoNuevo
 
 ***Salida***
+
+
 ---
 * DELETE `correo`
 Elimina un correo del usuario.
