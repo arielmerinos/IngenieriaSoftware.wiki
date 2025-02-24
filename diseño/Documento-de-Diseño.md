@@ -33,9 +33,14 @@ Describe las clases principales dentro de cada módulo usando UML.
 
 ## 🗺 Planos de Página (Wireframes)
 
+Todos los modelos de las páginas se encuentran 
+en [Miro](https://miro.com/app/board/uXjVIbF8mzg=/?share_link_id=773260038740)
+
 1. **Log in** 
 
 **Elementos**: Campos de entrada (correo electrónico, contraseña), botones de acción (Iniciar Sesión, Registrarse).
+
+![.\wireframes\login.png]![Login Wireframe](.\wireframes\login.png)
 
 **Descripción**: Página para que los usuarios y organizaciones inicien sesión en la plataforma.
 
@@ -45,23 +50,23 @@ Describe las clases principales dentro de cada módulo usando UML.
 
 **Descripción**: Página para la creación de cuentas de usuario y organización.
 
+![Registro Wireframe](./wireframes/registro.png)
+
 3. **Catálogo**
 
 **Elementos**: Barra de búsqueda, filtros, tarjetas informativas, botones de acción (Ver Convocatoria, Foro, Guardar).
 
 **Descripción**: Visualización del catálogo de becas, cursos y concursos con opciones de filtrado y búsqueda.
 
+![Oportunidades Wireframe](./wireframes/oportunidades.png)
+
 4. **Detalles de la convocatoria** 
 
 **Elementos**: Información detallada de la convocatoria, botón para aplicar, sección de foro.
 
-**Descripción**: Página con toda la información relevante de una convocatoria específica y opción para aplicar.
+**Descripción**: Página con toda la información relevante de una convocatoria específica y opción para aplicar y sección de comentarios. 
 
-5. **Foro**
-
-**Elementos**: Lista de comentarios, campo para agregar comentarios, botones de interacción (Responder, Me gusta).
-
-**Descripción**: Espacio para discusión y preguntas sobre las convocatorias.
+![Convocatoria Wireframe](./wireframes/convocatoria.png)
 
 
 6. **Perfil del usuario(currículum)**
@@ -76,11 +81,15 @@ Describe las clases principales dentro de cada módulo usando UML.
 
 **Descripción**: Página para buscar convocatorias, perfiles y organizaciones.
 
+![Oportunidades Wireframe](./wireframes/oportunidades.png)
+
 8. **Página de inicio** 
 
 **Elementos**: Barra de navegación, banner principal, secciones destacadas (becas, cursos, concursos), pie de página.
 
 **Descripción**: Página de bienvenida con acceso rápido a las secciones más importantes.
+
+![Home Wireframe](./wireframes/home.png)
 
 
 
