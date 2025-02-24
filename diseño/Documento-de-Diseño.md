@@ -164,7 +164,7 @@ Borrar cuenta.
  - correo
  - contrasena
 
-***Salida***
+
 
 ---
 ## Base de datos 
@@ -207,6 +207,7 @@ Obtiene el catalogo de convocvatorias que se le mostrará al usuario.
  - convocatorias
 
 ---
+
 * GET `busquedas`
 
 Obtiene las busquedas recientes del usuario.
