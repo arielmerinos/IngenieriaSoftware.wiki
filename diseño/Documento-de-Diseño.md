@@ -56,11 +56,12 @@ Lista y descripción de los módulos clave del sistema, por ejemplo:
 ---
 
 ## 📌 Clases y Responsabilidades
+[Diagrama Completo](https://drive.google.com/file/d/1mVcJfhGMGQjFJUl_uRRuDOI8_QT1yg9v/view?usp=sharing)
 ![](https://github.com/JuanSosaCiencias/IngenieriaSoftware/blob/main/docs/diagrams/clases.png)
 
 
 ## 📊 Modelo de Entidad-Relación
-
+[Diagrama Completo](https://drive.google.com/file/d/1mVcJfhGMGQjFJUl_uRRuDOI8_QT1yg9v/view?usp=sharing)
 ![](https://github.com/JuanSosaCiencias/IngenieriaSoftware/blob/main/docs/diagrams/entidadRelacion.png)
 
 
@@ -124,11 +125,12 @@ en [Miro](https://miro.com/app/board/uXjVIbF8mzg=/?share_link_id=773260038740)
 
 ![Home Wireframe](https://github.com/JuanSosaCiencias/IngenieriaSoftware/blob/main/docs/wireframes/home.png)
 
-## API
+## ⚒️API
 
 Con la intención de clarificar la manera en que le frontend interactúa con el backend ideamos una lista general de las rutas que debería inlcuir nuestra API REST.
 
-### /login/
+
+ * POST ``login``
 
 ***Entrada***
  - correo
@@ -136,13 +138,13 @@ Con la intención de clarificar la manera en que le frontend interactúa con el 
 
 ***Salida***
  - tokenDeSesion
-
-### /logout/
+---
+* POST ``logout``
 
 ***Entrada***
 - tokenDeSesion
-
-### POST /registro/
+---
+* POST ``registro``
 
 Crear cuenta.
 
@@ -152,8 +154,8 @@ Crear cuenta.
 
 ***Salida***
  - tokenSesion
-
-### DELETE /registro/
+---
+* DELETE `registro`
 
 Borrar cuenta.
 
@@ -164,9 +166,10 @@ Borrar cuenta.
 
 ***Salida***
 
-## Obtener cosas de la BD
+---
+## Base de datos 
 
-### GET /perfil/
+* GET `perfil`
 
 Obtiene los datos del perfil de un usuario.
 
@@ -192,8 +195,8 @@ Obtiene los datos del perfil de un usuario.
  - curriculum
  - portafolio
  - categorias
-
-### GET /catalogo/
+---
+* GET `catalogo`
 
 Obtiene el catalogo de convocvatorias que se le mostrará al usuario.
 
@@ -203,7 +206,8 @@ Obtiene el catalogo de convocvatorias que se le mostrará al usuario.
 ***Salida***
  - convocatorias
 
-### GET /busquedas/
+---
+* GET `busquedas`
 
 Obtiene las busquedas recientes del usuario.
 
@@ -212,8 +216,8 @@ Obtiene las busquedas recientes del usuario.
 
 ***Salida***
  - busquedas
-
-### GET /notificaciones/
+---
+* GET `notificaciones`
 
 Obtiene las notificaiones recientes del usuario.
 
@@ -223,7 +227,8 @@ Obtiene las notificaiones recientes del usuario.
 ***Salida***
  - notificaciones
 
-### GET /siguiendo/
+---
+* GET `siguiendo`
 
 Obtiene las cuentas que un usuario sigue.
 
@@ -234,7 +239,8 @@ Obtiene las cuentas que un usuario sigue.
 ***Salida***
  - cuentasSeguidas
 
-### GET /seguidores/
+---
+* GET `seguidores`
 
 Obtiene a los usuarios que siguen a otro usuario.
 
@@ -245,7 +251,8 @@ Obtiene a los usuarios que siguen a otro usuario.
 ***Salida***
  - seguidores
 
-### GET /convocatoria/
+---
+* GET `convocatoria`
 
 Obtienen los datos particulares de una convocatoria.
 
@@ -263,8 +270,8 @@ Obtienen los datos particulares de una convocatoria.
  - imagenes
  - comentarios
  - categorias
-
-### GET /categorias/
+---
+* GET `categorias`
 
 Obtiene una lista de las categorias disponibles.
 
@@ -272,9 +279,12 @@ Obtiene una lista de las categorias disponibles.
  - tokenSesion
 
 ***Salida***
+
  - categorias
 
-### GET /guardadas/
+
+---
+* GET `guardadas`
 
 Obtiene las convocatorias guardadas por un usuario.
 
@@ -283,10 +293,10 @@ Obtiene las convocatorias guardadas por un usuario.
 
 ***Salida***
  - convocatoriasGuardadas
-
+---
 ## Modificar cosas de la BD
 
-### POST /correo/
+* POST `correo`
 
 Añade un correo al usuario.
 
@@ -296,9 +306,8 @@ Añade un correo al usuario.
  - correoNuevo
 
 ***Salida***
-
-### DELETE /correo/
-
+---
+* DELETE `correo`
 Elimina un correo del usuario.
 
 ***Entrada***
@@ -308,7 +317,9 @@ Elimina un correo del usuario.
 
 ***Salida***
 
-### POST /contrasena/
+
+---
+* POST `contrasena`
 
 Modifica la contrasena del usuario.
 
@@ -319,7 +330,10 @@ Modifica la contrasena del usuario.
 
 ***Salida***
 
-### POST /data/
+* POST `data`
+
+
+---
 
 Altera uno de los datos del usuario.
 
@@ -332,7 +346,8 @@ Modifica los datos del usuario
 
 ***Salida***
 
-### POST /convocatoria/
+---
+* POST `convocatoria`
 
 Permite que un usuario publique una convocatoria.
 
@@ -345,9 +360,10 @@ Permite que un usuario publique una convocatoria.
  - fechaFinal
  - categorias
 
+---
 ***Salida***
 
-### DELETE /convocatoria/
+* DELETE `convocatoria`
 
 Borra una convocatoria publicada por el usuario.
 
@@ -357,7 +373,8 @@ Borra una convocatoria publicada por el usuario.
 
 ***Salida***
 
-### POST /comentario/
+---
+* POST `comentario`
 
 Permite que el usuario comente una convocatoria
 
@@ -368,7 +385,8 @@ Permite que el usuario comente una convocatoria
 
 ***Salida***
 
-### DELETE /comentario/
+---
+* DELETE `comentario`
 
 Permite al usuario borrar algun comentario quye haya hecho.
 
@@ -377,8 +395,8 @@ Permite al usuario borrar algun comentario quye haya hecho.
  - idComentario
 
 ***Salida***
-
-### POST /seguir/
+---
+* POST `seguir`
 
 Permite que un usuario siga a otro.
 
@@ -388,7 +406,8 @@ Permite que un usuario siga a otro.
 
 ***Salida***
 
-### DELETE /seguir/
+---
+* DELETE `seguir`
 
 Permite que el usuario deje de seguir una cuenta.
 
@@ -398,7 +417,8 @@ Permite que el usuario deje de seguir una cuenta.
 
 ***Salida***
 
-### POST /guardadas/
+---
+* POST `guardadas`
 
 Permite al usuario guardar una convocatoria.
 
@@ -407,8 +427,8 @@ Permite al usuario guardar una convocatoria.
  - idConvocatoria
 
 ***Salida***
-
-### DELETE /guardadas/
+---
+* DELETE `guardadas`
 
 Permite al usuario eliminar una convocatoria de sus convocatorias guardadas.
 
