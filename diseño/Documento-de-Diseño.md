@@ -365,7 +365,6 @@ Permite que un usuario publique una convocatoria.
  - categorias
 
 ---
-***Salida***
 
 * DELETE `convocatoria`
 
