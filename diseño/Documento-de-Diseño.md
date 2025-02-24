@@ -407,7 +407,6 @@ Permite que un usuario siga a otro.
  - tokenSesion
  - idUsuario
 
-***Salida***
 
 ---
 * DELETE `seguir`
