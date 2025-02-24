@@ -307,8 +307,6 @@ Añade un correo al usuario.
  - contrasena
  - correoNuevo
 
-***Salida***
-
 
 ---
 * DELETE `correo`
@@ -331,8 +329,6 @@ Modifica la contrasena del usuario.
  - viejaContrasena
  - nuevaContrasena
 
-***Salida***
-
 
 * POST `data`
 
@@ -347,8 +343,6 @@ Modifica los datos del usuario
  - tokenSesion
  - campos
  - datos
-
-***Salida***
 
 ---
 * POST `convocatoria`
@@ -374,8 +368,6 @@ Borra una convocatoria publicada por el usuario.
  - tokenSesion
  - idConvocatoria
 
-***Salida***
-
 ---
 * POST `comentario`
 
@@ -386,8 +378,6 @@ Permite que el usuario comente una convocatoria
  - idConvocatoria
  - texto
 
-***Salida***
-
 ---
 * DELETE `comentario`
 
@@ -396,8 +386,6 @@ Permite al usuario borrar algun comentario quye haya hecho.
 ***Entrada***
  - tokenSesion
  - idComentario
-
-***Salida***
 
 ---
 * POST `seguir`
@@ -418,8 +406,6 @@ Permite que el usuario deje de seguir una cuenta.
  - tokenSesion
  - idUsuario
 
-***Salida***
-
 ---
 * POST `guardadas`
 
@@ -429,7 +415,6 @@ Permite al usuario guardar una convocatoria.
  - tokenSesion
  - idConvocatoria
 
-***Salida***
 
 ---
 * DELETE `guardadas`
@@ -439,8 +424,6 @@ Permite al usuario eliminar una convocatoria de sus convocatorias guardadas.
 ***Entrada***
  - tokenSesion
  - idConvocatoria
-
-***Salida***
 
 
 
