@@ -83,8 +83,7 @@ Por cuestiones de tiempo todavía no es posible tener recomendaciones automátic
 
 
 ## 📊 Modelo de Entidad-Relación
-[Diagrama Completo](https://drive.google.com/file/d/1mVcJfhGMGQjFJUl_uRRuDOI8_QT1yg9v/view?usp=sharing)
-![](https://github.com/JuanSosaCiencias/IngenieriaSoftware/blob/main/docs/diagrams/entidadRelacion.png)
+![](https://github.com/arielmerinos/IngenieriaSoftware/blob/main/docs/diagrams/ER.png)
 
 
 ## 🗺 Planos de Página (wireframe)
