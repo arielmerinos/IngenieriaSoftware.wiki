@@ -131,6 +131,8 @@ en [Miro](https://miro.com/app/board/uXjVIbF8mzg=/?share_link_id=773260038740)
 
 **Descripción**: Visualización y edición del perfil del usuario, incluyendo su currículum y becas guardadas.
 
+![Perfil Wireframe](https://github.com/JuanSosaCiencias/IngenieriaSoftware/blob/main/docs/wireframes/Perfil.png)
+
 7. **Página de búsqueda** 
 
 **Elementos**: Barra de búsqueda, filtros, resultados de búsqueda.
@@ -152,6 +154,7 @@ en [Miro](https://miro.com/app/board/uXjVIbF8mzg=/?share_link_id=773260038740)
 **Elementos**: Barra de navegación, botón para crear organización.
 
 **Descripción**: Aquí se encuentran todas las organizaciones que han sido creadas. 
+![Perfil Wireframe](https://github.com/JuanSosaCiencias/IngenieriaSoftware/blob/main/docs/wireframes/Organizacion.png)
 
 ## Base de datos 
 
