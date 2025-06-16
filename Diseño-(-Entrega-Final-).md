@@ -78,12 +78,12 @@ Por cuestiones de tiempo todavía no es posible tener recomendaciones automátic
 
 
 ## 📌 Clases y Responsabilidades
-![Diagrama Completo](https://github.com/arielmerinos/IngenieriaSoftware/blob/develop/docs/diagrams/nuevoDiagramClases/classesFull.png)
+![Diagrama Completo](https://github.com/arielmerinos/IngenieriaSoftware/blob/main/docs/diagrams/nuevoDiagramClases/classesFull.png)
 
-![](https://github.com/arielmerinos/IngenieriaSoftware/blob/develop/docs/diagrams/nuevoDiagramClases/classes1.png)
-![](https://github.com/arielmerinos/IngenieriaSoftware/blob/develop/docs/diagrams/nuevoDiagramClases/classes2.png)
-![](https://github.com/arielmerinos/IngenieriaSoftware/blob/develop/docs/diagrams/nuevoDiagramClases/classes3.png)
-![](https://github.com/arielmerinos/IngenieriaSoftware/blob/develop/docs/diagrams/nuevoDiagramClases/classes4.png)
+![](https://github.com/arielmerinos/IngenieriaSoftware/blob/main/docs/diagrams/nuevoDiagramClases/classes1.png)
+![](https://github.com/arielmerinos/IngenieriaSoftware/blob/main/docs/diagrams/nuevoDiagramClases/classes2.png)
+![](https://github.com/arielmerinos/IngenieriaSoftware/blob/main/docs/diagrams/nuevoDiagramClases/classes3.png)
+![](https://github.com/arielmerinos/IngenieriaSoftware/blob/main/docs/diagrams/nuevoDiagramClases/classes4.png)
 
 
 
