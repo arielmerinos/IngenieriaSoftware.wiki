@@ -158,7 +158,7 @@ en [Miro](https://miro.com/app/board/uXjVIbF8mzg=/?share_link_id=773260038740)
 **Elementos**: Barra de navegación, botón para crear organización.
 
 **Descripción**: Aquí se encuentran todas las organizaciones que han sido creadas. 
-![Perfil Wireframe](https://github.com/JuanSosaCiencias/IngenieriaSoftware/blob/main/docs/wireframes/Organizacion.png)
+![Perfil Wireframe](https://github.com/JuanSosaCiencias/IngenieriaSoftware/blob/main/docs/wireframes/Organizacion.jpg)
 
 ## Base de datos 
 
