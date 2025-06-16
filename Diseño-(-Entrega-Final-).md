@@ -78,8 +78,13 @@ Por cuestiones de tiempo todavía no es posible tener recomendaciones automátic
 
 
 ## 📌 Clases y Responsabilidades
-[Diagrama Completo](https://drive.google.com/file/d/1mVcJfhGMGQjFJUl_uRRuDOI8_QT1yg9v/view?usp=sharing)
-![](https://github.com/JuanSosaCiencias/IngenieriaSoftware/blob/main/docs/diagrams/clases.png)
+![Diagrama Completo](https://github.com/arielmerinos/IngenieriaSoftware/blob/develop/docs/diagrams/nuevoDiagramClases/classesFull.png)
+
+![](https://github.com/arielmerinos/IngenieriaSoftware/blob/develop/docs/diagrams/nuevoDiagramClases/classes1.png)
+![](https://github.com/arielmerinos/IngenieriaSoftware/blob/develop/docs/diagrams/nuevoDiagramClases/classes2.png)
+![](https://github.com/arielmerinos/IngenieriaSoftware/blob/develop/docs/diagrams/nuevoDiagramClases/classes3.png)
+![](https://github.com/arielmerinos/IngenieriaSoftware/blob/develop/docs/diagrams/nuevoDiagramClases/classes4.png)
+
 
 
 ## 📊 Modelo de Entidad-Relación
